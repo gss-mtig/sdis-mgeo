@@ -68,7 +68,7 @@ Cambiar la línea:
 
 por:
 
-    ScriptAlias /cgi-bin/ "c:/OSGeo4W64/apps/qgis/bin/"
+    ScriptAlias /cgi-bin/ "c:/OSGeo4W/apps/qgis/bin/"
 
 **QGIS Server configuration**
 
@@ -82,7 +82,7 @@ Cambiar la líneas:
 
 por:
 
-    <Directory "c:/OSGeo4W64/apps/qgis/bin">
+    <Directory "c:/OSGeo4W/apps/qgis/bin">
         SetHandler cgi-script
         AllowOverride None
         Options ExecCGI
@@ -105,12 +105,12 @@ por:
 
 Al final del archivo escribir:
 
-    SetEnv GDAL_DATA "C:\OSGeo4W64\share\gdal"
-    SetEnv QGIS_AUTH_DB_DIR_PATH "C:\OSGeo4W64\apps\qgis\resources"
-    SetEnv PYTHONHOME "C:\OSGeo4W64\apps\Python37"
-    SetEnv PATH "C:\OSGeo4W64\bin;C:\OSGeo4W64\apps\qgis\bin;C:\OSGeo4W64\apps\Qt5\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem"
-    SetEnv QGIS_PREFIX_PATH "C:\OSGeo4W64\apps\qgis"
-    SetEnv QT_PLUGIN_PATH "C:\OSGeo4W64\apps\qgis\qtplugins;C:\OSGeo4W64\apps\Qt5\plugins"
+    SetEnv GDAL_DATA "C:\OSGeo4W\share\gdal"
+    SetEnv QGIS_AUTH_DB_DIR_PATH "C:\OSGeo4W\apps\qgis\resources"
+    SetEnv PYTHONHOME "C:\OSGeo4W\apps\Python312"
+    SetEnv PATH "C:\OSGeo4W\bin;C:\OSGeo4W\apps\qgis\bin;C:\OSGeo4W\apps\Qt5\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem"
+    SetEnv QGIS_PREFIX_PATH "C:\OSGeo4W\apps\qgis"
+    SetEnv QT_PLUGIN_PATH "C:\OSGeo4W\apps\qgis\qtplugins;C:\OSGeo4W\apps\Qt5\plugins"
 
 ### Test
 
