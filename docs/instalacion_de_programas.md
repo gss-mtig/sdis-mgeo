@@ -106,11 +106,11 @@ por:
 Al final del archivo escribir:
 
     SetEnv GDAL_DATA "C:\OSGeo4W\share\gdal"
-    SetEnv QGIS_AUTH_DB_DIR_PATH "C:\OSGeo4W\apps\qgis\resources"
+    SetEnv QGIS_AUTH_DB_DIR_PATH "C:\OSGeo4W\apps\qgis-ltr\resources"
     SetEnv PYTHONHOME "C:\OSGeo4W\apps\Python312"
-    SetEnv PATH "C:\OSGeo4W\bin;C:\OSGeo4W\apps\qgis\bin;C:\OSGeo4W\apps\Qt5\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem"
+    SetEnv PATH "C:\OSGeo4W\bin;C:\OSGeo4W\apps\qgis-ltr\bin;C:\OSGeo4W\apps\Qt5\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem"
     SetEnv QGIS_PREFIX_PATH "C:\OSGeo4W\apps\qgis"
-    SetEnv QT_PLUGIN_PATH "C:\OSGeo4W\apps\qgis\qtplugins;C:\OSGeo4W\apps\Qt5\plugins"
+    SetEnv QT_PLUGIN_PATH "C:\OSGeo4W\apps\qgis-ltr\qtplugins;C:\OSGeo4W\apps\Qt5\plugins"
 
 ### Test
 
