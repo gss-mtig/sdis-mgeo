@@ -68,7 +68,7 @@ Cambiar la línea:
 
 por:
 
-    ScriptAlias /cgi-bin/ "c:/OSGeo4W/apps/qgis/bin/"
+    ScriptAlias /cgi-bin/ "c:/OSGeo4W/apps/qgis-ltr/bin/"
 
 **QGIS Server configuration**
 
@@ -82,7 +82,7 @@ Cambiar la líneas:
 
 por:
 
-    <Directory "c:/OSGeo4W/apps/qgis/bin">
+    <Directory "c:/OSGeo4W/apps/qgis-ltr/bin">
         SetHandler cgi-script
         AllowOverride None
         Options ExecCGI
@@ -99,7 +99,7 @@ Cambiar la línea:
 
 por:
 
-    AddHandler cgi-script .cgi .pl .exe
+    AddHandler cgi-script .cgi .pl .asp .exe
 
 **Variables**
 
