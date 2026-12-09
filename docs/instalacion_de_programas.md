@@ -109,7 +109,7 @@ Al final del archivo escribir:
     SetEnv QGIS_AUTH_DB_DIR_PATH "C:\OSGeo4W\apps\qgis-ltr\resources"
     SetEnv PYTHONHOME "C:\OSGeo4W\apps\Python312"
     SetEnv PATH "C:\OSGeo4W\bin;C:\OSGeo4W\apps\qgis-ltr\bin;C:\OSGeo4W\apps\Qt5\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem"
-    SetEnv QGIS_PREFIX_PATH "C:\OSGeo4W\apps\qgis"
+    SetEnv QGIS_PREFIX_PATH "C:\OSGeo4W\apps\qgis-ltr"
     SetEnv QT_PLUGIN_PATH "C:\OSGeo4W\apps\qgis-ltr\qtplugins;C:\OSGeo4W\apps\Qt5\plugins"
 
 ### Test
