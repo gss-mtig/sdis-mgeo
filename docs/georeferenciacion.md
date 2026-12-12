@@ -1,12 +1,13 @@
 # Práctica: georreferenciar una imagen histórica
 
 !!! note "Material trasladado para revisar"
+
     Esta práctica se ha separado de la lectura de servidores de mapas para revisarla más adelante. Conserva el procedimiento anterior; convendrá revisar el conjunto de datos, las instrucciones y las capturas antes de usarla en clase.
 
 ## Descargar una imagen de la Cartoteca
 
 1. Abrir la [Cartoteca Digital del ICGC](https://cartotecadigital.icgc.cat/).
-2. Buscar **Trullás** y localizar el mapa *Mapa geológico y topográfico de la provincia de Barcelona: región segunda o del río Noya al mar*.
+2. Buscar **Trullás** y localizar el mapa _Mapa geológico y topográfico de la provincia de Barcelona: región segunda o del río Noya al mar_.
 3. Abrir la ficha del mapa y descargar la imagen en alta resolución.
 
    ![Descarga de la imagen de Trullás](img/cartotega_trullas_hdi.png "Descarga de la imagen de Trullás")
@@ -22,6 +23,7 @@
 ## Ejercicio de integración
 
 !!! question "Georreferenciar e integrar una imagen histórica — 4 puntos"
+
     Este ejercicio combina la imagen georreferenciada con el WMS de comarcas creado en la [práctica de QGIS Server](qgis_server.md).
 
     - Crear un visor con Leaflet que muestre el WMS de comarcas. **(2 puntos)**

@@ -17,7 +17,8 @@ En el formulario seleccionar todos los componentes
 Componentes XAMPP
 
 !!! warning
-Debido a que en los ordenadores de la UAB no se permite instalar software de forma permanente se debe instalar el XAMPP en la unidad de trabajo.
+
+    Debido a que en los ordenadores de la UAB no se permite instalar software de forma permanente se debe instalar el XAMPP en la unidad de trabajo.
 
 Siguiente -> Siguiente para el resto de opciones del asistente.
 
@@ -40,7 +41,8 @@ La siguiente ventana nos pide seleccionar una fuente de descarga. Lo normal es d
 A continuación se nos pide seleccionar el destino de la instalación, instalar los programas para todos los usuarios y opcionalmente crear un icono en el escritorio de nuestro PC.
 
 !!! warning
-Debido a que en los ordenadores de la UAB no se permite instalar software de forma permanente se debe instalar el en la unidad de trabajo.
+
+    Debido a que en los ordenadores de la UAB no se permite instalar software de forma permanente se debe instalar el en la unidad de trabajo.
 
 Siguiente -> Siguiente para el resto de opciones del asistente hasta llegar a la ventana **Select Packages**. Desde esta ventana podemos seleccionar qué programas queremos descargar e instalar:
 

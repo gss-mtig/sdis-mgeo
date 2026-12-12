@@ -1,6 +1,7 @@
 # Práctica: publicar un proyecto con QGIS Server
 
 !!! note "Material trasladado para revisar"
+
     Esta práctica se ha separado de la lectura de servidores de mapas para revisarla más adelante. Conserva el procedimiento anterior, que depende de QGIS Server, Apache y XAMPP en Windows; algunos pasos e imágenes pueden corresponder a versiones antiguas.
 
 ## Preparar el proyecto
@@ -40,18 +41,19 @@
 
 11. En GeoNetwork, editar el metadato «municipio» y añadir un recurso en línea:
 
-   - En **Recursos asociados → Recursos en línea**, seleccionar el protocolo WMS.
-   - Indicar la URL del servicio. Por ejemplo:
+- En **Recursos asociados → Recursos en línea**, seleccionar el protocolo WMS.
+- Indicar la URL del servicio. Por ejemplo:
 
-     ```text
-     http://localhost/cgi-bin/qgis_mapserv.fcgi.exe?VERSION=1.3.0&map=[RUTA_DE_ARCHIVO]/mun_com.qgs
-     ```
+  ```text
+  http://localhost/cgi-bin/qgis_mapserv.fcgi.exe?VERSION=1.3.0&map=[RUTA_DE_ARCHIVO]/mun_com.qgs
+  ```
 
-   - Seleccionar la capa de municipios y añadir el recurso.
+- Seleccionar la capa de municipios y añadir el recurso.
 
-   ![Añadir el WMS al metadato](img/geonetwork_add_wms.png "Añadir el WMS al metadato")
+![Añadir el WMS al metadato](img/geonetwork_add_wms.png "Añadir el WMS al metadato")
 
 !!! warning "Solo accesible desde el equipo local"
+
     Una URL que contiene `localhost` solo es accesible desde el propio ordenador. No permite que otros estudiantes o usuarios de Internet consulten el servicio; para compartirlo habría que desplegarlo en un servidor accesible y configurado para ello.
 
 **Siguiente:** [Georreferenciación](georeferenciacion.md).

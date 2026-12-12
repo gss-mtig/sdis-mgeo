@@ -24,6 +24,18 @@ Pulsa **Añadir**. `/vsicurl/` indica a GDAL que lea el archivo mediante HTTP y 
 
 Acércate y aléjate. El ráster debe seguir cubriendo la zona de Catalunya de la imagen sintética. Como el archivo es pequeño, la diferencia de velocidad puede no ser perceptible; el ejercicio demuestra el mecanismo, no una mejora de rendimiento medible.
 
+### Opción: probar un COG alojado en Internet
+
+Si tienes conexión, puedes repetir la prueba con el COG RGB que utiliza el [ejemplo de MapLibre COG Protocol](https://labs.geomatico.es/maplibre-cog-protocol/):
+
+```text
+/vsicurl/https://labs.geomatico.es/maplibre-cog-protocol/data/image.tif
+```
+
+Añádelo como una capa ráster igual que el archivo local. En esta URL, `/vsicurl/` es el prefijo de GDAL; la dirección del archivo COG propiamente dicho empieza por `https://`. El ejemplo externo usa el mismo archivo para mostrar una imagen RGB en MapLibre.
+
+Este alojamiento es de terceros y puede cambiar o dejar de responder. Si no carga, continúa con `http://127.0.0.1:8081/imagen_cog.tif`, que es el COG local preparado en la práctica anterior.
+
 ## Actividad breve
 
 **En parejas, 5–10 minutos:** comparad la capa abierta desde el archivo local con la capa añadida mediante `/vsicurl/`. Revisad qué devuelve la prueba `Range` de la lección anterior y explicad por qué un servidor que entrega solo el archivo completo reduce la ventaja del COG.
@@ -36,5 +48,6 @@ Acércate y aléjate. El ráster debe seguir cubriendo la zona de Catalunya de l
 
 - [Documentación GDAL: acceder a archivos remotos con `/vsicurl/`](https://gdal.org/en/stable/user/virtual_file_systems.html), consultada el 14 de noviembre de 2026.
 - [Manual de QGIS 3.44](https://docs.qgis.org/3.44/en/docs/user_manual/), consultado el 14 de noviembre de 2026.
+- [Ejemplos de MapLibre COG Protocol y archivo COG RGB](https://labs.geomatico.es/maplibre-cog-protocol/), consultados el 12 de diciembre de 2026.
 
 **Siguiente:** [Qué es GeoParquet](geoparquet.md).

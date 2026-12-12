@@ -5,9 +5,11 @@ En la práctica anterior publicamos un archivo GeoJSON estático. En esta lecci�
 Supabase ofrece PostgreSQL como servicio, una interfaz web para gestionar tablas y una Data API que expone tablas y funciones seleccionadas. Usaremos PostGIS para guardar puntos y una función que devuelve el conjunto como GeoJSON.
 
 !!! note "Configuración revisada"
+
     Procedimiento revisado en noviembre de 2026. La interfaz del panel puede cambiar; consulta la documentación oficial enlazada si los nombres de los menús difieren.
 
 !!! warning "Entorno gratuito y acceso público"
+
     La cuenta gratuita de Supabase permite hasta dos proyectos activos por cuenta y pausa automáticamente proyectos con poca actividad durante siete días. Para una clase con muchos alumnos, conviene preparar un proyecto común de demostración y repartir el acceso de lectura, o comprobar previamente las condiciones de las cuentas del alumnado. No dependas de que un proyecto gratuito permanezca activo durante todo el curso. [Detalles del plan gratuito](https://supabase.com/docs/guides/platform/free-project-pausing)
 
     En esta práctica publicaremos datos sintéticos. No subas datos personales, sensibles o cuya licencia no permita su redistribución. Solo habilitaremos lectura pública; no uses una clave secreta ni `service_role` en una página web.
@@ -150,6 +152,7 @@ Usa solo una clave publicable (`sb_publishable_…`) en esta URL. No pongas clav
 Abre el [comprobador de API de esta práctica](ejemplos/supabase/probar_api.html), pega la URL del proyecto y una **publishable key** (`sb_publishable_…`) y pulsa **Consultar**. La página envía una solicitud `POST` a la función, muestra la respuesta y no guarda los valores introducidos. La clave publicable está diseñada para usarse en clientes web; los permisos de la tabla y la política RLS limitan lo que permite hacer. [Tipos de claves de Supabase](https://supabase.com/docs/guides/getting-started/api-keys)
 
 !!! danger "No uses la clave secreta"
+
     No introduzcas una clave `sb_secret_…`, `service_role` ni una contraseña de base de datos en el comprobador o en código web. Las claves secretas pueden omitir las políticas RLS y deben mantenerse solo en un entorno de servidor.
 
 **Resultado esperado:** la respuesta es un `FeatureCollection` con cuatro objetos `Feature`, cada uno con su `geometry` y sus `properties`.

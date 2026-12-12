@@ -46,7 +46,7 @@ Publica servicios a partir de proyectos de QGIS. Puede ser una opción cuando la
 
 ### MapServer
 
-Servidor de mapas de código abierto que se configura principalmente mediante archivos de configuración llamados *mapfiles*. Es una alternativa cuando se busca controlar de forma explícita la definición de capas y servicios. Su configuración suele requerir conocimientos más técnicos.
+Servidor de mapas de código abierto que se configura principalmente mediante archivos de configuración llamados _mapfiles_. Es una alternativa cuando se busca controlar de forma explícita la definición de capas y servicios. Su configuración suele requerir conocimientos más técnicos.
 
 [Documentación de MapServer](https://mapserver.github.io/documentation.html)
 
@@ -108,6 +108,7 @@ En parejas, leed estos escenarios y para cada uno proponed:
 **Reflexión:** ¿qué responsabilidades tendría que asumir la organización además de instalar o contratar el software?
 
 !!! note "Materiales trasladados para revisar"
+
     Se han separado de esta lectura el [tutorial de QGIS Server](qgis_server.md) y la [práctica de georreferenciación](georeferenciacion.md). Sus procedimientos se revisarán más adelante.
 
 ## Referencias

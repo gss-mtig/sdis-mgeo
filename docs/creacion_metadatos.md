@@ -135,6 +135,7 @@ En el apartado de _Visión de Conjunto_ seleccionar una imagen descriptiva del c
 
 <!-- prettier-ignore -->
 !!! note "Nota"
+
     Esta imagen se puede generar desde el ArcGIS o con una captura de pantalla
 
 Una vez cargada la imagen presionar el botón de _Guardar y cerrar_

@@ -43,17 +43,22 @@ Leaflet es una biblioteca JavaScript para crear mapas interactivos en páginas w
 Descarga esta [plantilla HTML de Leaflet con el WMS](ejemplos/clientes_mapa/wms_leaflet.html), ábrela con un editor de texto y revisa las líneas indicadas. Después, abre el archivo en el navegador.
 
 ```html
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link
+  rel="stylesheet"
+  href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+/>
 <div id="mapa"></div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>
-  const mapa = L.map('mapa').setView([41.68, 1.85], 8);
+  const mapa = L.map("mapa").setView([41.68, 1.85], 8);
 
-  L.tileLayer.wms('https://geoserveis.icgc.cat/servei/catalunya/mapa-base/wms?', {
-    layers: 'topografic',
-    format: 'image/png',
-    transparent: true
-  }).addTo(mapa);
+  L.tileLayer
+    .wms("https://geoserveis.icgc.cat/servei/catalunya/mapa-base/wms?", {
+      layers: "topografic",
+      format: "image/png",
+      transparent: true,
+    })
+    .addTo(mapa);
 </script>
 ```
 
@@ -73,6 +78,7 @@ Con la misma capa abierta en QGIS y en Leaflet, comentad en parejas:
 **Resultado esperado:** la capa `topografic` se visualiza en los dos clientes, y puedes explicar que ambos solicitan un mapa al mismo WMS aunque la interfaz y las posibilidades sean diferentes.
 
 !!! warning "Si el mapa no aparece"
+
     Comprueba que tienes conexión a internet, que la URL acaba en `?` y que `layers` contiene exactamente `topografic`. Vuelve a abrir `GetCapabilities` para comprobar que el servicio y la capa están disponibles. Los servicios externos pueden cambiar o dejar de responder; si ocurre, utiliza el WMS alternativo indicado por el docente.
 
 ## Ejercicio
