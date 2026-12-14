@@ -39,6 +39,8 @@ Por eso en esta práctica generaremos un archivo `.mbtiles` que contiene teselas
 
 Las teselas vectoriales son útiles para mapas web interactivos que deben cargar con rapidez, ofrecer varios niveles de detalle y permitir cambiar el estilo en el navegador. También reducen la cantidad de información enviada para cada vista respecto a descargar una capa completa.
 
+Para observar la diferencia con el mismo conjunto de datos, prueba los visores de [GeoJSON con Leaflet](ejemplos/comparar_geojson_leaflet.html) y de [GeoJSON y teselas vectoriales con MapLibre](ejemplos/comparar_teselas_maplibre.html). El visor Leaflet permite alternar entre marcadores DOM y círculos en canvas; MapLibre permite cambiar entre el GeoJSON completo y las teselas. Sus paneles muestran tiempos de descarga y dibujo, tamaño recibido y memoria de JavaScript cuando el navegador la expone. En MapLibre, los bytes de las teselas también dependen de lo que exponga el navegador. Son mediciones orientativas: repite con caché desactivada y el mismo encuadre; la red, el navegador y sus cachés afectan al resultado. Consulta el [código del visor Leaflet](codigo_ejemplo_geojson_leaflet.md) y el [código del visor MapLibre](codigo_ejemplo_teselas_maplibre.md). Ambos usan datos publicados en MapTiler y requieren que introduzcas una clave de MapTiler Cloud al abrirlos; los ejemplos no guardan esa clave.
+
 Tienen límites: durante la preparación se pueden simplificar o recortar geometrías y excluir atributos. Por ello, no deben considerarse automáticamente una copia íntegra de los datos originales ni un sustituto de un archivo de descarga, una API de entidades o una base de datos para análisis. Conserva y publica el dato original por separado cuando sea necesario.
 
 ## Relación con otros servicios

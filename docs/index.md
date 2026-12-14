@@ -38,6 +38,8 @@ Materiales para la asignatura de Infraestructuras de Datos Espaciales (IDEs) del
   - [Crearlas con `ogr2ogr`](crear_teselas_vectoriales.md)
   - [Servirlas con TileServer GL Light](servir_teselas_vectoriales.md)
   - [Consumirlas en QGIS y MapLibre GL JS](consumir_teselas_vectoriales.md)
+  - [Código del ejemplo GeoJSON con Leaflet](codigo_ejemplo_geojson_leaflet.md)
+  - [Código del ejemplo de teselas con MapLibre](codigo_ejemplo_teselas_maplibre.md)
 - Catálogos STAC:
   - [Descubrir datos con un catálogo STAC](catalogo_stac.md)
   - [Explorar y consumir un catálogo Portolan](portolan.md)
