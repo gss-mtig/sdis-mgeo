@@ -70,6 +70,7 @@ nav:
       - Publicar un archivo GeoParquet: servir_geoparquet.md
       - Consumir GeoParquet en QGIS: consumir_geoparquet.md
   - Ejercicio final de la materia: ejercicio_final_ide.md
+  - Recursos de la comunidad: recursos_comunidad.md
   - Instalación de programas: instalacion_de_programas.md
 
 plugins:
