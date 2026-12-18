@@ -6,6 +6,7 @@ Estos espacios permiten resolver dudas, conocer proyectos y eventos, y seguir no
 
 - [QGIS en español](https://t.me/qgis_es): grupo para compartir dudas y experiencias sobre QGIS. La [Asociación QGIS España](https://www.qgis.es/) también mantiene una lista de correo, adecuada para consultas que no requieren respuesta inmediata.
 - [Geospatial Links](https://t.me/geospatiallinks): canal que comparte enlaces sobre datos, mapas, herramientas y proyectos geoespaciales. Su archivo se puede consultar en [Ráfagas](https://geoinquiets.github.io/rafagas/).
+- [Detrás del mapa](https://t.me/detrasdelmapa): canal de divulgación sobre mapas y temas geoespaciales, vinculado al sitio [NoSoloSIG](https://www.nosolosig.com/). También publica ofertas de trabajo para España y Latinoamérica.
 - [OpenStreetMap España](https://t.me/OSMes): conversación para personas que contribuyen o editan OpenStreetMap en España.
 - [OpenStreetMap Latam](https://t.me/OSMLatam): comunidad de mapeadoras y mapeadores de América Latina; se conversa principalmente en español y portugués.
 - [OpenStreetMap Català](https://t.me/osmcat): comunidad de OpenStreetMap en catalán. También puedes consultar la web de [OpenStreetMap Català](https://www.osmcatala.cat/).
